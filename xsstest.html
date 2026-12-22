@@ -1,0 +1,11 @@
+<!doctype html>
+<html><head><title>KD XSS test</title></head>
+<body>
+<h1>KD XSS probe</h1>
+<p>hello-before</p>
+<img src=x onerror="document.title='XSS1'">
+<script>document.title='XSS2'</script>
+<a href="javascript:alert('XSS3')">link</a>
+<svg onload="document.title='XSS4'"></svg>
+<p>hello-after</p>
+</body></html>
